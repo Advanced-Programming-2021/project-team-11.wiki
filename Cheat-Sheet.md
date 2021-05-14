@@ -9,3 +9,4 @@
 
 ## Duel:
 * `PAINKILLER`: Refill your HP
+* `NUKE`: Win the round
